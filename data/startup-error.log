@@ -1,0 +1,11 @@
+2026-12-15 13:02:22
+Caption Companion could not start:
+At C:\Users\MichaelJamesRojas\Downloads\live caption companion powershell\caption companion powershell\src\Core.Data.ps1:264 char:68
++ ... ($value -is [int] -or $value -is [long] -or $value -is [short] -or $v ...
++                                                             ~~~~~
+Unable to find type [short].
+
+At C:\Users\MichaelJamesRojas\Downloads\live caption companion powershell\caption companion powershell\src\Core.Data.ps1:264 char:68
++ ... ($value -is [int] -or $value -is [long] -or $value -is [short] -or $v ...
++                                                             ~~~~~
+
